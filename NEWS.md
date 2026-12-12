@@ -1,3 +1,7 @@
+## igvShiny 1.10.1 - 2026-12-12
+* Fix names with spaces being cut, with score and strand lost, in bed and local splice junction tracks
+* Fix loadSpliceJunctionTrackFromLocalData drawing no arcs for junctions with a plain name or none
+
 ## igvShiny 1.9.53
 * Fix local-file track urls on addresses with a query string: strip it for every loader, not just bed/bedpe (#88)
 * Fix get_css_genomes() raising on a failed registry connection instead of falling back to the built-in genome list (#182)
