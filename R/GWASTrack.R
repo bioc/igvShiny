@@ -198,6 +198,7 @@ GWASTrack <- function(trackName,
     x <- NULL
     url <-
       tempfile(tmpdir = tdir, fileext = ".gwas") # expanded in javascript
+    data <- .dropMissingPositions(data, pos.col, trackName)
     write.table(
       data,
       sep = "\t",
