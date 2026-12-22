@@ -1,3 +1,5 @@
+## igvShiny 1.10.2 - 2026-12-22
+* Fix bed features with a missing score losing strand and exons, and a missing name being drawn as NA
 ## igvShiny 1.10.1 - 2026-12-12
 * Fix names with spaces being cut, with score and strand lost, in bed and local splice junction tracks
 * Fix loadSpliceJunctionTrackFromLocalData drawing no arcs for junctions with a plain name or none

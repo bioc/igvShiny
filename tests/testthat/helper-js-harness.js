@@ -438,9 +438,15 @@ function runHarness(jsPath, scenario) {
             }
             return p;
          };
+         // bed text R actually wrote (path in argv[4]), decoded as is
+         const hostileText = process.argv[4]
+            ? fs.readFileSync(process.argv[4], 'utf8')
+            : 'chr1\t100\t200\tgene A\t500\t+\n';
          results.bedDelimiter = {
             configs: configs.slice(),
             bedFeatures: await decode(parserConfig(configs[0]), bedText),
+            bedHostileFeatures:
+               await decode(parserConfig(configs[0]), hostileText),
             junctionLocalFeatures:
                await decode(parserConfig(configs[1]), juncText),
             junctionRemoteSpaceFeatures: await decode(
